@@ -1,3 +1,4 @@
+### Activity 3.1 - Project Analysis 
 | Sr. No. | Functions from User Perspective         | Functions from Designer Perspective                                      |
 |--------|------------------------------------------|-------------------------------------------------------------------------|
 | 1      | Switching on and off the machine         | Input recognition                                                       |
@@ -14,7 +15,12 @@
 | 15     | Energy source                             | Adapter (for continuous power supply)                                   |
 
 ***
+### Activity 3.2 - Function Tree 
 
+![Function Tree](<https://github.com/E-Division-2024-25-Even/REPO-04/blob/8722ff306ed5a1c0589aaf646972ce294bb515d7/Screenshot%202025-04-18%20141934.png>)
+
+***
+### Activity 3.3 Morphological Chart
 ***
 | Serial No. | Subfunctions                              | Means 1                                                                 | Means 2                                                                 | Means 3                                                                 | Means 4                                                                 |
 |------------|-------------------------------------------|-------------------------------------------------------------------------|-------------------------------------------------------------------------|-------------------------------------------------------------------------|-------------------------------------------------------------------------|
@@ -25,6 +31,7 @@
 | 5          | Energy source                             | ![image](https://raw.githubusercontent.com/E-Division-2024-25-Even/REPO-04/8722ff306ed5a1c0589aaf646972ce294bb515d7/Screenshot%202025-04-18%20142155.png) | ![image](https://raw.githubusercontent.com/E-Division-2024-25-Even/REPO-04/8722ff306ed5a1c0589aaf646972ce294bb515d7/Screenshot%202025-04-18%20142204.png) | ![image](https://raw.githubusercontent.com/E-Division-2024-25-Even/REPO-04/8722ff306ed5a1c0589aaf646972ce294bb515d7/Screenshot%202025-04-18%20142210.png) | ![image](https://raw.githubusercontent.com/E-Division-2024-25-Even/REPO-04/8722ff306ed5a1c0589aaf646972ce294bb515d7/Screenshot%202025-04-18%20142220.png) |
 
 ***
+### Activity 3.4 CONCEPT DESIGN
 | Serial No. | Subfunctions   | Concept 1       | Concept 2        | Concept 3           | Concept 4        |
 |------------|----------------|------------------|------------------|---------------------|------------------|
 | 1          | Ball shooter   | Joystick         | Switch           | Potentiometer       | Console          |
@@ -34,12 +41,7 @@
 | 6          | Energy source  | Adapter          | Voltage supplier | Adaptor             | Li battery       |
 
 ***
-### Activity 2 - Function Tree 
-
-![Function Tree](<https://github.com/E-Division-2024-25-Even/REPO-04/blob/8722ff306ed5a1c0589aaf646972ce294bb515d7/Screenshot%202025-04-18%20141934.png>)
-
-***
-### Design Concepts
+Design Concepts
 
 - **Design 1**  
 ![image alt](https://github.com/E-Division-2024-25-Even/REPO-04/blob/8722ff306ed5a1c0589aaf646972ce294bb515d7/Screenshot%202025-04-18%20142239.png)
