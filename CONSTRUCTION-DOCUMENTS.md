@@ -1,4 +1,4 @@
-| Sr. No. | Functions from User Perspective         | Functio****ns from Designer Perspective                                      |
+| Sr. No. | Functions from User Perspective         | Functions from Designer Perspective                                      |
 |--------|------------------------------------------|-------------------------------------------------------------------------|
 | 1      | Switching on and off the machine         | Input recognition                                                       |
 | 2      | Score display                            | LCD display                                                             |
@@ -22,8 +22,7 @@
 | 2          | Ball shooter                              |                  |                 |                  |                |
 | 3          | Indicators (for start, stop, foul, result)|                  |                 |                  |                |
 | 4          | Score sensors                             |                  |                 |                  |                |
-| 5          |                                           |                  |                 |                  |                |
-| 6          | Energy source                             |                  |                 |                  |                |
+| 5          | Energy source                                                         |                 |                  |                |
 
 ***
 | Serial No. | Subfunctions   | Concept 1       | Concept 2        | Concept 3           | Concept 4        |
