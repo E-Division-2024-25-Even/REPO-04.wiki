@@ -16,13 +16,13 @@
 ***
 
 ***
-| Serial No. | Subfunctions                              | Means 1          | Means 2         | Means 3          | Means 4        |
-|------------|-------------------------------------------|------------------|-----------------|------------------|----------------|
-| 1          | Shooter control                           |                  |                 |                  |                |
-| 2          | Ball shooter                              |                  |                 |                  |                |
-| 3          | Indicators (for start, stop, foul, result)|                  |                 |                  |                |
-| 4          | Score sensors                             |                  |                 |                  |                |
-| 5          | Energy source                                                         |                 |                  |                |
+| Serial No. | Subfunctions                              | Means 1                                                                 | Means 2                                                                 | Means 3                                                                 | Means 4                                                                 |
+|------------|-------------------------------------------|-------------------------------------------------------------------------|-------------------------------------------------------------------------|-------------------------------------------------------------------------|-------------------------------------------------------------------------|
+| 1          | Shooter control                           | ![image](https://raw.githubusercontent.com/E-Division-2024-25-Even/REPO-04/8722ff306ed5a1c0589aaf646972ce294bb515d7/Screenshot%202025-04-18%20141958.png) | ![image](https://raw.githubusercontent.com/E-Division-2024-25-Even/REPO-04/8722ff306ed5a1c0589aaf646972ce294bb515d7/Screenshot%202025-04-18%20142006.png) | ![image](https://raw.githubusercontent.com/E-Division-2024-25-Even/REPO-04/8722ff306ed5a1c0589aaf646972ce294bb515d7/Screenshot%202025-04-18%20142012.png) | ![image](https://raw.githubusercontent.com/E-Division-2024-25-Even/REPO-04/8722ff306ed5a1c0589aaf646972ce294bb515d7/Screenshot%202025-04-18%20142021.png) |
+| 2          | Ball shooter                              | ![image](https://raw.githubusercontent.com/E-Division-2024-25-Even/REPO-04/8722ff306ed5a1c0589aaf646972ce294bb515d7/Screenshot%202025-04-18%20142026.png) | ![image](https://raw.githubusercontent.com/E-Division-2024-25-Even/REPO-04/8722ff306ed5a1c0589aaf646972ce294bb515d7/Screenshot%202025-04-18%20142033.png) | ![image](https://raw.githubusercontent.com/E-Division-2024-25-Even/REPO-04/8722ff306ed5a1c0589aaf646972ce294bb515d7/Screenshot%202025-04-18%20142039.png) | ![image](https://raw.githubusercontent.com/E-Division-2024-25-Even/REPO-04/8722ff306ed5a1c0589aaf646972ce294bb515d7/Screenshot%202025-04-18%20142049.png) |
+| 3          | Indicators (start, stop, foul, result)    | ![image](https://raw.githubusercontent.com/E-Division-2024-25-Even/REPO-04/8722ff306ed5a1c0589aaf646972ce294bb515d7/Screenshot%202025-04-18%20142055.png) | ![image](https://raw.githubusercontent.com/E-Division-2024-25-Even/REPO-04/8722ff306ed5a1c0589aaf646972ce294bb515d7/Screenshot%202025-04-18%20142101.png) | ![image](https://raw.githubusercontent.com/E-Division-2024-25-Even/REPO-04/8722ff306ed5a1c0589aaf646972ce294bb515d7/Screenshot%202025-04-18%20142106.png) | ![image](https://raw.githubusercontent.com/E-Division-2024-25-Even/REPO-04/8722ff306ed5a1c0589aaf646972ce294bb515d7/Screenshot%202025-04-18%20142120.png) |
+| 4          | Score sensors                             | ![image](https://raw.githubusercontent.com/E-Division-2024-25-Even/REPO-04/8722ff306ed5a1c0589aaf646972ce294bb515d7/Screenshot%202025-04-18%20142125.png) | ![image](https://raw.githubusercontent.com/E-Division-2024-25-Even/REPO-04/8722ff306ed5a1c0589aaf646972ce294bb515d7/Screenshot%202025-04-18%20142133.png) | ![image](https://raw.githubusercontent.com/E-Division-2024-25-Even/REPO-04/8722ff306ed5a1c0589aaf646972ce294bb515d7/Screenshot%202025-04-18%20142140.png) | ![image](https://raw.githubusercontent.com/E-Division-2024-25-Even/REPO-04/8722ff306ed5a1c0589aaf646972ce294bb515d7/Screenshot%202025-04-18%20142150.png) |
+| 5          | Energy source                             | ![image](https://raw.githubusercontent.com/E-Division-2024-25-Even/REPO-04/8722ff306ed5a1c0589aaf646972ce294bb515d7/Screenshot%202025-04-18%20142155.png) | ![image](https://raw.githubusercontent.com/E-Division-2024-25-Even/REPO-04/8722ff306ed5a1c0589aaf646972ce294bb515d7/Screenshot%202025-04-18%20142204.png) | ![image](https://raw.githubusercontent.com/E-Division-2024-25-Even/REPO-04/8722ff306ed5a1c0589aaf646972ce294bb515d7/Screenshot%202025-04-18%20142210.png) | ![image](https://raw.githubusercontent.com/E-Division-2024-25-Even/REPO-04/8722ff306ed5a1c0589aaf646972ce294bb515d7/Screenshot%202025-04-18%20142220.png) |
 
 ***
 | Serial No. | Subfunctions   | Concept 1       | Concept 2        | Concept 3           | Concept 4        |
@@ -42,13 +42,10 @@
 ### Design Concepts
 
 - **Design 1**  
-  *(Add details or sketches here)*
-
+![image alt](https://github.com/E-Division-2024-25-Even/REPO-04/blob/8722ff306ed5a1c0589aaf646972ce294bb515d7/Screenshot%202025-04-18%20142239.png)
 - **Design 2**  
-  *(Add details or sketches here)*
-
+![image alt](https://github.com/E-Division-2024-25-Even/REPO-04/blob/8722ff306ed5a1c0589aaf646972ce294bb515d7/Screenshot%202025-04-18%20142251.png)
 - **Design 3**  
-  *(Add details or sketches here)*
-
+![image alt](https://github.com/E-Division-2024-25-Even/REPO-04/blob/8722ff306ed5a1c0589aaf646972ce294bb515d7/Screenshot%202025-04-18%20142259.png)
 - **Design 4**  
-  *(Add details or sketches here)*
+[  ]![image alt](https://github.com/E-Division-2024-25-Even/REPO-04/blob/8722ff306ed5a1c0589aaf646972ce294bb515d7/Screenshot%202025-04-18%20142312.png)
