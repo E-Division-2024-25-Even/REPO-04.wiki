@@ -1,9 +1,9 @@
-**# question and answer**
+**### Question and Answer**
 
-### 🕹️ Design Problem Statements: Semi-Automatic Gaming Machine
+🕹️ Design Problem Statements: Semi-Automatic Gaming Machine
 
 
-### 🎮 TEAM Number - 04 — Design Requirement Table
+###🎮  — Design Requirement Table
 
 | SL. No. | Questions                                                  | Answers                                              | Objective | Function | Constraint |
 |---------|------------------------------------------------------------|------------------------------------------------------|-----------|----------|-------------|
