@@ -41,13 +41,13 @@
 | 6          | Energy source  | Adapter          | Voltage supplier | Adaptor             | Li battery       |
 
 ***
-Design Concepts
+### Activity 3.4 Design Concepts
 
-- **Design 1**  
+- **3.4.1 concept 1**  
 ![image alt](https://github.com/E-Division-2024-25-Even/REPO-04/blob/8722ff306ed5a1c0589aaf646972ce294bb515d7/Screenshot%202025-04-18%20142239.png)
-- **Design 2**  
+- **3.4.2 concept 2**  
 ![image alt](https://github.com/E-Division-2024-25-Even/REPO-04/blob/8722ff306ed5a1c0589aaf646972ce294bb515d7/Screenshot%202025-04-18%20142251.png)
-- **Design 3**  
+- **3.4.3 concept 3**  
 ![image alt](https://github.com/E-Division-2024-25-Even/REPO-04/blob/8722ff306ed5a1c0589aaf646972ce294bb515d7/Screenshot%202025-04-18%20142259.png)
-- **Design 4**  
+- **3.4.4 concept 4**  
 [  ]![image alt](https://github.com/E-Division-2024-25-Even/REPO-04/blob/8722ff306ed5a1c0589aaf646972ce294bb515d7/Screenshot%202025-04-18%20142312.png)
