@@ -1,4 +1,4 @@
-| Sr. No. | Functions from User Perspective         | Functions from Designer Perspective                                      |
+| Sr. No. | Functions from User Perspective         | Functio****ns from Designer Perspective                                      |
 |--------|------------------------------------------|-------------------------------------------------------------------------|
 | 1      | Switching on and off the machine         | Input recognition                                                       |
 | 2      | Score display                            | LCD display                                                             |
