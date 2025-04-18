@@ -34,9 +34,9 @@
 | 6          | Energy source  | Adapter          | Voltage supplier | Adaptor             | Li battery       |
 
 ***
-### Activity 2 - Function Tree (Paste Image Below)
+### Activity 2 - Function Tree 
 
-![Function Tree](<Paste-your-image-link-here>)
+![Function Tree](<https://github.com/E-Division-2024-25-Even/REPO-04/blob/8722ff306ed5a1c0589aaf646972ce294bb515d7/Screenshot%202025-04-18%20141934.png>)
 
 ***
 ### Design Concepts
