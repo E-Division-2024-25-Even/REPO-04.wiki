@@ -3,7 +3,7 @@
 
 ### 🎮 TEAM Number - 04 — Design Requirement Table
 
-| Sr. No. | Questions                                                  | Answers                                              | Objective | Function | Constraint |
+| SL. No. | Questions                                                  | Answers                                              | Objective | Function | Constraint |
 |---------|------------------------------------------------------------|------------------------------------------------------|-----------|----------|-------------|
 | 1       | Is the machine meant for arcade entertainment?            | Yes                                                  | -         | -        | ✅          |
 | 2       | Can both adult and children play with the machine?        | Yes                                                  | ✅        | -        | ✅          |
