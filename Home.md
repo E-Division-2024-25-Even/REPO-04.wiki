@@ -1,1 +1,1 @@
-Welcome to the REPO-04 wiki!
+![image alt](https://github.com/E-Division-2024-25-Even/REPO-04/blob/8722ff306ed5a1c0589aaf646972ce294bb515d7/ChatGPT%20Image%20Apr%2018%2C%202025%2C%2002_12_09%20PM.png)
