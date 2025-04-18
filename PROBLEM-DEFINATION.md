@@ -1,3 +1,5 @@
+**# question and answer**
+
 ### 🕹️ Design Problem Statements: Semi-Automatic Gaming Machine
 
 
@@ -21,7 +23,7 @@
 | 14      | Is the machine fixed or portable?                         | Portable                                             | -         | -        | ✅          |
 | 15      | Will the machine use hydraulic or servo-based motion?     | Both                                                 | -         | -        | ✅          |
 | 16      | Will the machine be lightweight?                          | Yes                                                  | -         | ✅       | -           |
-
+**#  Problem Statement**
 
 | Sr. No. | Problem Statement |
 |--------|-------------------|
